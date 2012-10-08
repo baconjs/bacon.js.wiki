@@ -41,3 +41,11 @@ Like `flatMap`, switch creates new streams for each source event. Instead of mer
 ![switch](https://raw.github.com/wiki/raimohanska/bacon.js/baconjs-switch.png)
 
 Result stream ends when source stream has ended and the latest created stream has ended.
+
+### scan
+
+Scans stream `a` with given seed value. Result Property starts with the seed value and gets a new value for each new value in stream `a`. New values are generated using the given function, which in this case is a self-explanatory "concat".
+
+![scan](https://raw.github.com/wiki/raimohanska/bacon.js/baconjs-scan.png)
+
+Result Property ends when source stream ends.

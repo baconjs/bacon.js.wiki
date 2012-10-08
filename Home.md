@@ -44,7 +44,7 @@ Result stream ends when source stream has ended and the latest created stream ha
 
 ### scan
 
-Scans stream `a` with given seed value. Result Property starts with the seed value and gets a new value for each new value in stream `a`. New values are generated using the given function, which in this case is a self-explanatory "concat".
+Scans stream `a` with given seed value. Result Property starts with the seed value and gets a new value for each new value in stream `a`. New values are generated using the given function, which in this case is given in the method accessor form ".concat", that will call the concat method of the strings involved.
 
 ![scan](https://raw.github.com/wiki/raimohanska/bacon.js/baconjs-scan.png)
 

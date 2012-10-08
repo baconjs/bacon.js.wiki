@@ -4,7 +4,7 @@ I put some diagrams to illustrate how some of the more involved bacon.js methods
 
 ### merge
 
-Merges events from both streams into the result stream.
+Merges events from both streams `a` and `b` into the result stream.
 
 ![merge](https://raw.github.com/wiki/raimohanska/bacon.js/baconjs-merge.png)
 
@@ -12,11 +12,19 @@ Result stream ends when both streams have ended.
 
 ### combine
 
-Combines the latest values of two streams/properties using a given function. In this example, a self-explanatory `plus` function is used.
+Combines the latest values of property `a` and stream or property `b` using a given function. In this example, a self-explanatory `plus` function is used.
 
 ![combine](https://raw.github.com/wiki/raimohanska/bacon.js/baconjs-combine.png)
 
-First output event is generated when both streams have produced a value. The combined stream ends when either of the inputs ends.
+First output event is generated when both `a` and `b` have produced a value. The combined stream ends when either of the inputs ends.
+
+### sampledBy
+
+Like combine, but only outputs a new value on a new value to the `b` stream.
+
+![sampledBy](https://raw.github.com/wiki/raimohanska/bacon.js/baconjs-sampledBy.png)
+
+Ends when `b` ends. If no function is given, just outputs the values of `a`.
 
 ### flatMap
 

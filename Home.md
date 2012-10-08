@@ -1,6 +1,6 @@
 Welcome to the bacon.js wiki.
 
-Here are some diagrams that illustrate the functioning of some Bacon.js methods.
+I put some diagrams to illustrate how some of the more involved bacon.js methods work.
 
 ### merge
 

@@ -4,8 +4,8 @@ Here are some diagrams that illustrate the functioning of some Bacon.js methods.
 
 ### merge
 
-![merge](baconjs-merge.png)
+![merge](https://raw.github.com/wiki/raimohanska/bacon.js/baconjs-merge.png)
 
 ### flatMap
 
-![flatMap](baconjs-flatmap.png)
+![flatMap](https://raw.github.com/wiki/raimohanska/bacon.js/baconjs-flatmap.png)

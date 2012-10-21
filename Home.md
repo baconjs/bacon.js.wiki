@@ -1,10 +1,11 @@
 Welcome to the bacon.js wiki.
 
-## Who's usign Bacon.js
+## Who's using Bacon.js
 
 I know there's already quite a few users out there. I'd like to hear your stories and list some impressive cases here to gain credibility for the lib.
 
 * Me (Juha Paananen) - making delicious web UIs for our customers
+* Flowdock - Bacon does the heavy lifting to keep our Backbone models up-to-date in real-time
 * You?
 
 Please add your name here if you want to confess as a bacon user!

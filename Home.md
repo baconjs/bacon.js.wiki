@@ -1,5 +1,16 @@
 Welcome to the bacon.js wiki.
 
+## Who's usign Bacon.js
+
+I know there's already quite a few users out there. I'd like to hear your stories and list some impressive cases here to gain credibility for the lib.
+
+* Me (Juha Paananen) - making delicious web UIs for our customers
+* You?
+
+Please add your name here if you want to confess as a bacon user!
+
+## Diagrams
+
 I put some diagrams to illustrate how some of the more involved bacon.js methods work.
 
 ### merge

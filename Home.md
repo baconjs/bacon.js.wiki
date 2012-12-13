@@ -46,11 +46,11 @@ Creates a new stream for each value in the source stream, using the given functi
 
 Result stream ends when both the source stream and all the so-far created streams have ended.
 
-### switch
+### flatMapLatest
 
-Like `flatMap`, switch creates new streams for each source event. Instead of merging all created streams, it "switches" between them so that when a new stream is created, the earlierly created stream is no longer listened to.
+Like `flatMap`, flatMapLatest creates new streams for each source event. Instead of merging all created streams, it "switches" (hence the former name "switch") between them so that when a new stream is created, the earlierly created stream is no longer listened to.
 
-![switch](https://raw.github.com/wiki/raimohanska/bacon.js/baconjs-switch.png)
+![flatMapLatest](https://raw.github.com/wiki/raimohanska/bacon.js/baconjs-switch.png)
 
 Result stream ends when source stream has ended and the latest created stream has ended.
 

@@ -4,7 +4,7 @@ Welcome to the bacon.js wiki.
 
 I know there's already quite a few users out there. I'd like to hear your stories and list some impressive cases here to gain credibility for the lib.
 
-* Me (Juha Paananen) - making delicious web UIs for our customers
+* Reaktor - Making delicious web UIs for our customers
 * Flowdock - Bacon does the heavy lifting to keep our Backbone models up-to-date in real-time
 * You?
 

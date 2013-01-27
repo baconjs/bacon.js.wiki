@@ -4,3 +4,4 @@ Welcome to the bacon.js wiki. There's not much here, be feel free to add stuff. 
 * [Diagrams](https://github.com/raimohanska/bacon.js/wiki/Diagrams) - For the visual learners
 * [Related projects](https://github.com/raimohanska/bacon.js/wiki/Related-projects)
 * [More documentation](https://github.com/raimohanska/bacon.js/wiki/More-documentation) - blog posts and stuff
+* [Google Groups](https://groups.google.com/forum/?fromgroups#!forum/baconjs)

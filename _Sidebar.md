@@ -1,4 +1,4 @@
-* [Documentation](https://github.com/raimohanska/bacon.js/wiki/More-documentation)
+* [Documentation](https://github.com/raimohanska/bacon.js/wiki/Documentation)
 * [FAQ](https://github.com/raimohanska/bacon.js/wiki/FAQ)
 * [Users](https://github.com/raimohanska/bacon.js/wiki/Users)
 * [Diagrams](https://github.com/raimohanska/bacon.js/wiki/Diagrams)

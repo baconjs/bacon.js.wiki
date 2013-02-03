@@ -1,3 +1,4 @@
+* [Home](https://github.com/raimohanska/bacon.js/wiki)
 * [Documentation](https://github.com/raimohanska/bacon.js/wiki/Documentation)
 * [FAQ](https://github.com/raimohanska/bacon.js/wiki/FAQ)
 * [Users](https://github.com/raimohanska/bacon.js/wiki/Users)

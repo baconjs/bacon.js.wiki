@@ -2,3 +2,4 @@
 - [Tutorial part I](http://nullzzz.blogspot.fi/2012/11/baconjs-tutorial-part-i-hacking-with.html)
 - [Tutorial part II](http://nullzzz.blogspot.fi/2012/11/baconjs-tutorial-part-ii-get-started.html)
 - [Tutorial part III](http://nullzzz.blogspot.fi/2012/12/baconjs-tutorial-part-iii-ajax-and-stuff.html)
+- [The Chicken-Egg problem](http://baconjs.blogspot.fi/2013/02/chicken-egg-and-baconjs.html) - advanced Bacon

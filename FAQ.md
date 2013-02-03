@@ -1,3 +1,9 @@
+### How do I get the latest value of a Property?
+
+There is no getLatestValue method available and will not be either. You get the value by subscribing to the stream/property (using onValue) and handling the values in your callback. If you need the value of more than one source, use one of the combine methods.
+
+Bacon.js works so that Properties and EventStreams connect to their sources (such as jQuery events) when they have at least one listener. They also automatically disconnect when there are no listeners. So, subscribing to the stream or property is important also from this aspect.
+
 ### Why isn't my Property updated?
 
 You have a situation like this:

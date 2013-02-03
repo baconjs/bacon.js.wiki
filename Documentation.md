@@ -1,5 +1,10 @@
+The [readme](https://github.com/raimohanska/bacon.js/blob/master/README.md) remains the main source of documentation. In addition, I recommend reading at least the following blog posts to get started.
+
 - [Bacon.js Makes Functional Reactive Programming Sizzle - Flowdock Blog](http://blog.flowdock.com/2013/01/22/functional-reactive-programming-with-bacon-js/)
 - [Tutorial part I](http://nullzzz.blogspot.fi/2012/11/baconjs-tutorial-part-i-hacking-with.html)
 - [Tutorial part II](http://nullzzz.blogspot.fi/2012/11/baconjs-tutorial-part-ii-get-started.html)
 - [Tutorial part III](http://nullzzz.blogspot.fi/2012/12/baconjs-tutorial-part-iii-ajax-and-stuff.html)
+
+You may also consider reading
+
 - [The Chicken-Egg problem](http://baconjs.blogspot.fi/2013/02/chicken-egg-and-baconjs.html) - advanced Bacon

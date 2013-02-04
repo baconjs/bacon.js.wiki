@@ -36,3 +36,9 @@ It's up to you. You may apply FRP to solve some isolated problems in your applic
 There are no benchmarks that would compare a large-scale Bacon.js solution to something else as of yet. Neither have I ever heard of anyone experiencing Bacon.js related performance problems. The system is not in fact very complicated, so you shouldn't experience major overhead in comparison with, for instance, just using jQuery events. In my [Worzone](http://juhajasatu.com/worzone/) game I shamelessly throw events around for every little thing that happens in the game (for instance, when a bullet moves a pixel), and according to my profiling in Chrome, the Bacon.js dispatching mechanism doesn't really show in the results. But that's hardly a real performance test. I didn't experience notable performance gain or loss when I converted the game from RxJs either. So, for me, it looks like perf's o.k.
 
 There'a a related [Issue](https://github.com/raimohanska/bacon.js/issues/56) related to performance testing.
+
+### How is the learning curve of Bacon.js?
+
+Stepping into FRP from imperative programming is a big change, and will definitely take some time to grasp. However, if you're familiar with FP list handling (map, filter, flatMap...), you'll find similarities. I've had a couple of hands-on Bacon.js [workshops](https://github.com/raimohanska/bacon-devday-code) so far and every single participant was able to complete at least a couple of features on their own (well, I gave some hints for sure).
+
+Try it out and tell me.

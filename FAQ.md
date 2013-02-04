@@ -49,3 +49,9 @@ Currently, Bacon.js supports creating EventStreams from jQuery events, DOM Event
 
     var bus = new Bacon.Bus()
     bus.push("event")
+
+### What's the difference to RxJs?
+
+Bacon.js is inspired by RxJs and has similar concepts. The main difference in the design is the existence of two flavors of Observables: EventStream and Property, each of which have clearly defined semantics. The RxJs Observable does not tie the semantics as tightly. For instance, in RxJs there are "hot" and "cold" observables that behave differently even though the expose the same Observable interface.
+
+Also, Bacon.js is fully open-source and has (arguably) better documentation.

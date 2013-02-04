@@ -21,12 +21,12 @@ You'd like the console to log 'SECOND' but it logs 'FIRST' instead.
 
 What's happening here is that your Property won't get updated when there are no listeners. Before you add an actual listener using onValue, the Property is not active; it's not listening to the underlying Bus. It ignores input until someone's interested. So it all boils down to the "laziness" of all Bacon streams and properties. This is a key feature too: the streams automatically "plug in" to their sources when a listner is added, and "unplug" when there are no more listeners.
 
-# How does FRP / Bacon.js work on large scale?
+### How does FRP / Bacon.js work on large scale?
 
 So far my impression is that you can use FRP on both the small scale and the large, but that it is not a magic bullet for solving your problems. You'll still have to think about application architecture or you'll run into similar problems (spaghetti code) as with other paradigms.
 
 You might consider applying an MVC-style architecture to your application and use Bacon.js streams and properties for communication between components. You're Models may be Streams, Properties or more complex objects exposing Streams, Properties and Buses. Have a look at [one of my blog posts](http://baconjs.blogspot.fi/2013/02/chicken-egg-and-baconjs.html) on TodoMVC with Bacon.js for some more information on this.
 
-# What I loose when I use FRP? What are the cons?
+### What I loose when I use FRP? What are the cons?
 
 It's up to you. You may apply FRP to solve some isolated problems in your application and lose nothing. Or you may model your application in a new way. If you, for instance, ditch MVF frameworks and use Bacon+jQuery instead, you'll get a somewhat simpler solution, less indirection and better composability. Then again, you'll lose the specific benefits of the framework. For instance, Backbone Collections are great and if you master them, you don't necessarily want to use them. The good news is that you don't have to throw good things away. Bacon.js is not a framework, so it plays ball with frameworks. Please use any combination you like and tell me how you did it and how did you succeed.

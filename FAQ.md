@@ -42,3 +42,10 @@ There'a a related [Issue](https://github.com/raimohanska/bacon.js/issues/56) rel
 Stepping into FRP from imperative programming is a big change, and will definitely take some time to grasp. However, if you're familiar with FP list handling (map, filter, flatMap...), you'll find similarities. I've had a couple of hands-on Bacon.js [workshops](https://github.com/raimohanska/bacon-devday-code) so far and every single participant was able to complete at least a couple of features on their own (well, I gave some hints for sure).
 
 Try it out and tell me.
+
+### How do I integrate Bacon.js with X?
+
+Currently, Bacon.js supports creating EventStreams from jQuery events, DOM EventTarget, Node.js EventEmitter, jQuery Deferred, or any polling function. Have a look at the readme. If you need to plug in other sources, creating an EventStream yourself isn't actually very hard. Have a look at the [source code](https://github.com/raimohanska/bacon.js/blob/master/src/Bacon.coffee) where all of these converters are implemented for reference. One option is always to create a Bus and just push events into that:
+
+    var bus = new Bacon.Bus()
+    bus.push("event")

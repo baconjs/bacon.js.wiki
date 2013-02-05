@@ -25,7 +25,7 @@ What's happening here is that your Property won't get updated when there are no 
 
 So far my impression is that you can use FRP on both the small scale and the large, but that it is not a magic bullet for solving your problems. You'll still have to think about application architecture or you'll run into similar problems (spaghetti code) as with other paradigms.
 
-You might consider applying an MVC-style architecture to your application and use Bacon.js streams and properties for communication between components. You're Models may be Streams, Properties or more complex objects exposing Streams, Properties and Buses. Have a look at [one of my blog posts](http://baconjs.blogspot.fi/2013/02/chicken-egg-and-baconjs.html) on TodoMVC with Bacon.js for some more information on this.
+You might consider applying an MVC-style architecture to your application and use Bacon.js streams and properties for communication between components. Your Models may be Streams, Properties or more complex objects exposing Streams, Properties and Buses. Have a look at [one of my blog posts](http://baconjs.blogspot.fi/2013/02/chicken-egg-and-baconjs.html) on TodoMVC with Bacon.js for some more information on this.
 
 ### What I loose when I use FRP? What are the cons?
 

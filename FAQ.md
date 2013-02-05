@@ -51,10 +51,20 @@ Try it out and tell me.
 
 ### How do I integrate Bacon.js with X?
 
-Currently, Bacon.js supports creating EventStreams from jQuery events, DOM EventTarget, Node.js EventEmitter, jQuery Deferred, or any polling function. Have a look at the readme. If you need to plug in other sources, creating an EventStream yourself isn't actually very hard. Have a look at the [source code](https://github.com/raimohanska/bacon.js/blob/master/src/Bacon.coffee) where all of these converters are implemented for reference. One option is always to create a Bus and just push events into that:
+Currently, Bacon.js supports creating EventStreams from jQuery events, DOM EventTarget, Node.js EventEmitter, jQuery Deferred, or any polling function. Have a look at the readme. 
+
+If you need to plug in other sources, creating an EventStream yourself isn't actually very hard. Have a look at the [source code](https://github.com/raimohanska/bacon.js/blob/master/src/Bacon.coffee) where all of these converters are implemented for reference. 
+
+One option is always to create a Bus and just push events into that:
 
     var bus = new Bacon.Bus()
     bus.push("event")
+
+### How can I integrate bacon to my (coffeescript/haxe/dart/etc) code?
+
+Just like you'd use any other Javascript library.
+
+Bacon.js is a CoffeeScript library that's build into Javascript using [Grunt](http://gruntjs.com/). You can use one of the [built js](https://github.com/raimohanska/bacon.js/tree/master/dist) files as you like, or you can use it as a dependency in your Node.js, Yeoman or Bower project. See readme.
 
 ### What's the difference to RxJs?
 

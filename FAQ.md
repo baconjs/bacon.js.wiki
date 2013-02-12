@@ -60,6 +60,10 @@ One option is always to create a Bus and just push events into that:
     var bus = new Bacon.Bus()
     bus.push("event")
 
+###  I like coffeescript more than JS, but notice all your examples are in JS. Would I be better off just using JS with Bacon?
+
+Bacon.js itself is written in CoffeeScript, which is better-suited for functional programming than Javascript, because of the nicer lambda syntax. Go ahead with CoffeeScript, should work fine. The examples are in JavaScript because that's the lowest common denominator; everyone reads JS.
+
 ### How can I integrate bacon to my (coffeescript/haxe/dart/etc) code?
 
 Just like you'd use any other Javascript library.

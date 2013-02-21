@@ -29,7 +29,7 @@ Assume you have properties A and B and a a property C = A + B. When the value of
 
 It would be nice if the "framework" had support for that but I haven't figured out a generic way for this yet. The thing is that Bacon.js uses the same "subscribe" mechanism internally that it provides to application code. This means that it has no means to coordinate updates that involve multiple streams/properties.
 
-Issue #84 addresses this problem.
+Issue [#84](https://github.com/raimohanska/bacon.js/issues/85) addresses this problem.
 
 ### How does FRP / Bacon.js work on large scale?
 

@@ -1,4 +1,4 @@
-Interesting projects somehow related to Bacon.js.
+Interesting projects somehow related to Bacon.js. And some demos.
 
 - [TodoMVC with Bacon.js and jQuery](https://github.com/raimohanska/todomvc/blob/bacon-jquery/labs/architecture-examples/baconjs/js/app.js)
 - [TodoMVC with Bacon.js and Backbone](https://github.com/pyykkis/todomvc/blob/bacon-transparency-require/labs/dependency-examples/bacon_transparency_require/src/app.coffee)
@@ -9,3 +9,4 @@ Interesting projects somehow related to Bacon.js.
 - [JBacon - A Java port of Bacon.js](https://github.com/Freezerburn/JBacon)
 - [Bacon'n'Fay - Demo with Bacon.js and Fay](https://github.com/NicolasT/Bacon-n-Fay)
 - [Bacon Flavoured Spreadsheet Demo](http://latentflip.github.com/bacon_js_spreadsheet/)
+- [Bacon.js Ajax example](https://github.com/raimohanska/baconjs-examples/blob/master/resources/public/index.html)

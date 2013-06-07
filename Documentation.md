@@ -6,4 +6,4 @@ The [readme](https://github.com/raimohanska/bacon.js/blob/master/README.md) rema
 - [Tutorial part III](http://nullzzz.blogspot.fi/2012/12/baconjs-tutorial-part-iii-ajax-and-stuff.html)
 - [The Chicken-Egg problem](http://baconjs.blogspot.fi/2013/02/chicken-egg-and-baconjs.html) - advanced Bacon
 - [Bacon.js on the server - Abesto's blog](http://abesto.net/bacon-js-on-the-server)
-- [Philip Roberts' presentation](http://latentflip.com/bacon-talk-realtimeconfeu/)
+- Philip Roberts' preso ([video](http://www.youtube.com/watch?v=jIsxcXBWthI)) ([slides](http://latentflip.com/bacon-talk-realtimeconfeu/))

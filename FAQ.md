@@ -23,13 +23,9 @@ What's happening here is that your Property won't get updated when there are no 
 
 ### Does bacon.js support synchronized/atomic updates of Properties?
 
-No. Sorry. Not smart enough to do that yet.
+Yes! Added in v0.4.0. See Issue [#84](https://github.com/raimohanska/bacon.js/issues/85) for more details.
 
 Assume you have properties A and B and a a property C = A + B. When the value of A changes from `a1` to `a2` and B changes from `b1` to `b2` *simultaneously*, you'd like C to update atomically so that it would go straight from a1+b1 to a2+b2. Unfortunately, Bacon.js does not recognize simultaneous events/updates and you'll get a transitional state when C=a2+b1 or C=a1+b2.
-
-It would be nice if the "framework" had support for that but I haven't figured out a generic way for this yet. The thing is that Bacon.js uses the same "subscribe" mechanism internally that it provides to application code. This means that it has no means to coordinate updates that involve multiple streams/properties.
-
-Issue [#84](https://github.com/raimohanska/bacon.js/issues/85) addresses this problem.
 
 ### How does FRP / Bacon.js work on large scale?
 

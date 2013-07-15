@@ -25,7 +25,7 @@ What's happening here is that your Property won't get updated when there are no 
 
 Yes! Added in v0.4.0. See Issue [#84](https://github.com/raimohanska/bacon.js/issues/85) for more details.
 
-Assume you have properties A and B and a a property C = A + B. When the value of A changes from `a1` to `a2` and B changes from `b1` to `b2` *simultaneously*, you'd like C to update atomically so that it would go straight from a1+b1 to a2+b2. Unfortunately, Bacon.js does not recognize simultaneous events/updates and you'll get a transitional state when C=a2+b1 or C=a1+b2.
+Assume you have properties A and B and a a property C = A + B. When the value of A changes from `a1` to `a2` and B changes from `b1` to `b2` *simultaneously*, you'd like C to update atomically so that it would go straight from a1+b1 to a2+b2. And it indeed does, starting from 0.4.0.
 
 ### How does FRP / Bacon.js work on large scale?
 

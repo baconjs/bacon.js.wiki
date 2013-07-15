@@ -7,3 +7,4 @@ The [readme](https://github.com/raimohanska/bacon.js/blob/master/README.md) rema
 - [The Chicken-Egg problem](http://baconjs.blogspot.fi/2013/02/chicken-egg-and-baconjs.html) - advanced Bacon
 - [Bacon.js on the server - Abesto's blog](http://abesto.net/bacon-js-on-the-server)
 - Philip Roberts' preso ([video](http://www.youtube.com/watch?v=jIsxcXBWthI)) ([slides](http://latentflip.com/bacon-talk-realtimeconfeu/))
+- [Implementing a Functional-Reactive Search UI with Bacon.js](http://joefiorini.com/posts/implementing-a-functional-reactive-search-ui-with-baconjs) by @joefiorini

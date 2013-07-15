@@ -3,6 +3,8 @@ Interesting projects somehow related to Bacon.js. And some demos.
 ## Related libraries and plugins
 
 - [Bacon.Plugins](https://github.com/wolfflow/Bacon.Plugins) by @wolfflow
+- [bacon-jquery-bindings](https://github.com/raimohanska/bacon-jquery-bindings)
+- [Francis](https://github.com/raimohanska/francis) - a Scala port of Bacon.js
 - [Backbone.EventStreams - Backbone events as EventStreams](https://github.com/pyykkis/Backbone.EventStreams)
 - [Eggs - Reactive Javascript App Framework With Bacon.js](https://github.com/thenikso/eggs.js)
 - [Rendactive - reactive template rendering with Bacon.js and Spark](https://github.com/RoboTeddy/rendactive.js)
@@ -13,6 +15,7 @@ Interesting projects somehow related to Bacon.js. And some demos.
 - [TodoMVC with Bacon.js and jQuery](https://github.com/raimohanska/todomvc/blob/bacon-jquery/labs/architecture-examples/baconjs/js/app.js)
 - [TodoMVC with Bacon.js and Backbone](https://github.com/pyykkis/todomvc/blob/bacon-transparency-require/labs/dependency-examples/bacon_transparency_require/src/app.coffee)
 - [TodoMVC with Bacon.js and Rendactive](https://github.com/RoboTeddy/rendactive.js/blob/master/examples/todo/todo.coffee)
+- [Worzone](https://github.com/raimohanska/worzone) - the original Bacon.js demo game
 - [Bacon'n'Fay - Demo with Bacon.js and Fay](https://github.com/NicolasT/Bacon-n-Fay)
 - [Bacon Flavoured Spreadsheet Demo](http://latentflip.github.com/bacon_js_spreadsheet/)
 - [Bacon.js Ajax example](https://github.com/raimohanska/baconjs-examples/blob/master/resources/public/index.html)

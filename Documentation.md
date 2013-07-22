@@ -8,3 +8,4 @@ The [readme](https://github.com/raimohanska/bacon.js/blob/master/README.md) rema
 - [Bacon.js on the server - Abesto's blog](http://abesto.net/bacon-js-on-the-server)
 - Philip Roberts' preso ([video](http://www.youtube.com/watch?v=jIsxcXBWthI)) ([slides](http://latentflip.com/bacon-talk-realtimeconfeu/))
 - [Implementing a Functional-Reactive Search UI with Bacon.js](http://joefiorini.com/posts/implementing-a-functional-reactive-search-ui-with-baconjs) by @joefiorini
+- [Functional Reactive Programming with Bacon.js](http://joshondesign.com/2013/06/07/eventsfrp) by Josh Marinacci

@@ -1,5 +1,3 @@
-## Diagrams
-
 I put some diagrams to illustrate how some of the more involved bacon.js methods work.
 
 ### merge

@@ -33,7 +33,7 @@ So far my impression is that you can use FRP on both the small scale and the lar
 
 You might consider applying an MVC-style architecture to your application and use Bacon.js streams and properties for communication between components. Your Models may be Streams, Properties or more complex objects exposing Streams, Properties and Buses. Have a look at [one of my blog posts](http://baconjs.blogspot.fi/2013/02/chicken-egg-and-baconjs.html) on TodoMVC with Bacon.js for some more information on this.
 
-### What I loose when I use FRP? What are the cons?
+### What I lose when I use FRP? What are the cons?
 
 It's up to you. You may apply FRP to solve some isolated problems in your application and lose nothing. Or you may model your application in a new way. If you, for instance, ditch MVF frameworks and use Bacon+jQuery instead, you'll get a somewhat simpler solution, less indirection and better composability. Then again, you'll lose the specific benefits of the framework. For instance, Backbone Collections are great and if you master them, you don't necessarily want to lose them. The good news is that you don't have to throw good things away. Bacon.js is not a framework, so it plays ball with frameworks. Have a look at how @pyykkis combined [Bacon with Backbone collections](https://github.com/pyykkis/todomvc/blob/bacon-backbone-require/labs/dependency-examples/bacon_backbone_require/src/models/todo_list.coffee). Please use any combination you like and tell me how you did it and how did you succeed :)
 

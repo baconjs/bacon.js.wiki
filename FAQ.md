@@ -59,7 +59,7 @@ Try it out and tell me.
 
 Currently, Bacon.js supports creating EventStreams from jQuery events, DOM EventTarget, Node.js EventEmitter, jQuery Deferred, or any polling function. Have a look at the readme. 
 
-If you need to plug in other sources, creating an EventStream yourself isn't actually very hard. Have a look at the [source code](https://github.com/raimohanska/bacon.js/blob/master/src/Bacon.coffee) where all of these converters are implemented for reference. 
+If you need to plug in other sources, creating an EventStream yourself isn't actually very hard. Have a look at the [source code](https://github.com/raimohanska/bacon.js/blob/master/src/Bacon.coffee) where all of these converters are implemented for reference. Also, read my [blog post](http://baconjs.blogspot.fi/2013/12/wrapping-things-in-bacon.html).
 
 One option is always to create a Bus and just push events into that:
 
@@ -85,3 +85,9 @@ Also, Bacon.js is fully open-source and has (arguably) better documentation.
 ### Doesn't this turn "callback" hell into "mapfiltercombine" hell? How I will integrate a new developer to my FRP code?
 
 What FRP does to callback hell is the same thing that FP does to for-loops. Some may argue that for-loops are easier to read than a map-filter-combo. It's the same thing with all new tools. Some managers fear that their employees will never learn Scala, so everything has to be written in Java. Would you still like to write code in Cobol?
+
+### What if I have multiple Frames in my application?
+
+Bacon.js used `instanceof` checks and has some internal state that relies on the assumption that there's only one instance of the "Bacon machine".
+
+Use a single instance of Bacon and share it between your frames. Like `window.Bacon = window.parent.Bacon`. See [related issue](https://github.com/baconjs/bacon.js/issues/296)

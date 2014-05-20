@@ -20,7 +20,7 @@ First output event is generated when both `a` and `b` have produced a value. The
 
 Like combine, but only outputs a new value on a new value to the `b` stream.
 
-![sampledBy](https://raw.github.com/wiki/baconjs/bacon.js/baconjs-sampledBy.png)
+![sampledBy](https://raw.github.com/wiki/baconjs/bacon.js/baconjs-sampledby.png)
 
 Ends when `b` ends. If no function is given, just outputs the values of `a`.
 

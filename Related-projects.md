@@ -6,6 +6,7 @@ Interesting projects somehow related to Bacon.js. And some demos.
 - [bacon.jquery](https://github.com/baconjs/bacon.jquery) - jQuery bindings
 - [Bacon.Plugins](https://github.com/wolfflow/Bacon.Plugins) by @wolfflow
 - [bacon-browser](https://github.com/sykopomp/bacon-browser) - High-level utilities for handling browser-related events (mostly non-DOM).
+- [bacon.decorate](https://github.com/mikaelbr/bacon.decorate) - Function decorators to wrap values as reactive data types. Unify APIs and abstracting time using Functional Reactive Programming
 - [Francis](https://github.com/raimohanska/francis) - a Scala port of Bacon.js
 - [Backbone.EventStreams - Backbone events as EventStreams](https://github.com/pyykkis/Backbone.EventStreams)
 - [Eggs - Reactive Javascript App Framework With Bacon.js](https://github.com/thenikso/eggs.js)

@@ -22,3 +22,4 @@ Interesting projects somehow related to Bacon.js. And some demos.
 - [Bacon'n'Fay - Demo with Bacon.js and Fay](https://github.com/NicolasT/Bacon-n-Fay)
 - [Bacon Flavoured Spreadsheet Demo](http://latentflip.github.com/bacon_js_spreadsheet/)
 - [Bacon.js Ajax example](https://github.com/raimohanska/baconjs-examples/blob/master/resources/public/index.html)
+- [Making a Collaborative Piano Using Functional Reactive Programming](http://open.bekk.no/making-a-collaborative-piano-using-functional-reactive-programming-frp)

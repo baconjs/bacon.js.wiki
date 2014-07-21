@@ -23,6 +23,24 @@ What's happening here is that your Property won't get updated when there are no 
 
 You may consider using a [Bacon.Model](https://github.com/baconjs/bacon.model) instead. That'll give you a "settable property" with a bunch of additional features.
 
+### Why isn't my subscriber called?
+
+There's a catch in using `Bacon.fromArray`: if you attach multiple subscribers, it will spit all of its contents to the first one and the latter subscribers will never be called. So, if you do for example this:
+
+```javascript
+$(function() {
+  var stream = Bacon.fromArray([1,2,new Bacon.Error("oops")])
+  stream.onValue(function(x) {
+      console.log("value", x)
+  })
+  stream.onError(function(x) {
+      console.log("error", x)
+  })
+});
+```
+
+... the errors won't be logged. In real applications, you probably won't be using `fromArray` sources this way, but if you just want a workaround, you can change `fromArray(x)` to `fromArray(x).delay(0)` to get an asynchronous source that'll handle multiple subscribers properly.
+
 ### Does bacon.js support synchronized/atomic updates of Properties?
 
 Yes! Added in v0.4.0. See Issue [#84](https://github.com/raimohanska/bacon.js/issues/85) for more details.

@@ -41,7 +41,7 @@ $(function() {
 
 ... the errors won't be logged. In real applications, you probably won't be using `fromArray` sources this way, but if you just want a workaround, you can change `fromArray(x)` to `sequentially(0, x)` to get an asynchronous source that'll handle multiple subscribers properly.
 
-Check you [this fiddle)(http://jsfiddle.net/563Fm/2/)
+Check you [this fiddle)(http://jsfiddle.net/563Fm/2/) and [this issue](https://github.com/baconjs/bacon.js/issues/367) for details.
 
 ### Does bacon.js support synchronized/atomic updates of Properties?
 

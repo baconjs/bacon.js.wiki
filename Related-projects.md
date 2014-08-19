@@ -1,18 +1,25 @@
 Interesting projects somehow related to Bacon.js. And some demos.
 
-## Related libraries and plugins
+## Integration
 
-- [bacon.model](https://github.com/baconjs/bacon.model) - a plugin for advanced bindings support
 - [bacon.jquery](https://github.com/baconjs/bacon.jquery) - jQuery bindings
-- [Bacon.Plugins](https://github.com/wolfflow/Bacon.Plugins) by @wolfflow
 - [bacon-browser](https://github.com/sykopomp/bacon-browser) - High-level utilities for handling browser-related events (mostly non-DOM).
-- [bacon.decorate](https://github.com/mikaelbr/bacon.decorate) - Function decorators to wrap values as reactive data types. Unify APIs and abstracting time using Functional Reactive Programming
-- [Francis](https://github.com/raimohanska/francis) - a Scala port of Bacon.js
 - [Backbone.EventStreams - Backbone events as EventStreams](https://github.com/pyykkis/Backbone.EventStreams)
 - [can.bacon](https://github.com/sykopomp/can.bacon) - Bacon.js support for [CanJS](http://canjs.com) and vice-versa.
 - [angular-bacon - bindings to angularjs scopes](https://github.com/lauripiispanen/angular-bacon)
-- [Eggs - Reactive Javascript App Framework With Bacon.js](https://github.com/thenikso/eggs.js)
+- [react-bacon - React mixin for Bacon](https://github.com/jamesmacaulay/react-bacon)
+
+## Extensions
+
+- [bacon.model](https://github.com/baconjs/bacon.model) - a plugin for advanced bindings support
+- [Bacon.Plugins](https://github.com/wolfflow/Bacon.Plugins) by @wolfflow
+- [bacon.decorate](https://github.com/mikaelbr/bacon.decorate) - Function decorators to wrap values as reactive data types. Unify APIs and abstracting time using Functional Reactive Programming
+
+## Related projects
+
 - [Rendactive - reactive template rendering with Bacon.js and Spark](https://github.com/RoboTeddy/rendactive.js)
+- [Francis](https://github.com/raimohanska/francis) - a Scala port of Bacon.js
+- [Eggs - Reactive Javascript App Framework With Bacon.js](https://github.com/thenikso/eggs.js)
 - [JBacon - A Java port of Bacon.js](https://github.com/Freezerburn/JBacon)
 
 ## Demos

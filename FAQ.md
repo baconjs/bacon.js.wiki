@@ -25,7 +25,7 @@ You may consider using a [Bacon.Model](https://github.com/baconjs/bacon.model) i
 
 ### Why isn't my subscriber called?
 
-There's a catch in using `Bacon.fromArray`: if you attach multiple subscribers, it will spit all of its contents to the first one and the latter subscribers will never be called. So, if you do for example this:
+There's a catch in using `Bacon.fromArray` (as well as `Bacon.once` and other synchronously responding sources): if you attach multiple subscribers, it will spit all of its contents to the first one and the latter subscribers will never be called. So, if you do for example this:
 
 ```javascript
 $(function() {
@@ -40,6 +40,8 @@ $(function() {
 ```
 
 ... the errors won't be logged. In real applications, you probably won't be using `fromArray` sources this way, but if you just want a workaround, you can change `fromArray(x)` to `sequentially(0, x)` to get an asynchronous source that'll handle multiple subscribers properly.
+
+You wrap any stream as asynchronous by using `stream.delay(0)` too, but here's the catch that `Error` events aren't delayed.
 
 Check you [this fiddle](http://jsfiddle.net/563Fm/2/) and [this issue](https://github.com/baconjs/bacon.js/issues/367) for details.
 

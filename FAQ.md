@@ -43,7 +43,7 @@ $(function() {
 
 You wrap any stream as asynchronous by using `stream.delay(0)` too, but here's the catch that `Error` events aren't delayed.
 
-Check you [this fiddle](http://jsfiddle.net/563Fm/2/) and [this issue](https://github.com/baconjs/bacon.js/issues/367) for details.
+Check you [this fiddle](http://jsfiddle.net/563Fm/4/) and [this issue](https://github.com/baconjs/bacon.js/issues/367) for details.
 
 ### Does bacon.js support synchronized/atomic updates of Properties?
 

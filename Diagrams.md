@@ -14,7 +14,7 @@ Combines the latest values of property `a` and stream or property `b` using a gi
 
 ![combine](https://raw.github.com/wiki/baconjs/bacon.js/baconjs-combine.png)
 
-First output event is generated when both `a` and `b` have produced a value. The combined stream ends when either of the inputs ends.
+First output event is generated when both `a` and `b` have produced a value. The combined stream ends when both the inputs have ended or one has ended without having produced a value.
 
 ### sampledBy
 

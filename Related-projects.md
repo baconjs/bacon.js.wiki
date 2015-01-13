@@ -17,6 +17,7 @@ Interesting projects somehow related to Bacon.js. And some demos.
 
 ## Related projects
 
+- [FRHTTP] - Functional reactive HTTP server in Node using Bacon.js.  Can be used instead of or along side ExpressJS.
 - [Rendactive - reactive template rendering with Bacon.js and Spark](https://github.com/RoboTeddy/rendactive.js)
 - [Francis](https://github.com/raimohanska/francis) - a Scala port of Bacon.js
 - [Eggs - Reactive Javascript App Framework With Bacon.js](https://github.com/thenikso/eggs.js)

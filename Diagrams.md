@@ -12,7 +12,7 @@ Result stream ends when both streams have ended.
 
 Combines the latest values of property `a` and stream or property `b` using a given function. In this example, a self-explanatory `plus` function is used.
 
-![combine](https://raw.github.com/wiki/baconjs/bacon.js/baconjs-combine.png)
+![combine](baconjs-combine.png)
 
 First output event is generated when both `a` and `b` have produced a value. The combined stream ends when both the inputs have ended or one has ended without having produced a value.
 
@@ -20,7 +20,7 @@ First output event is generated when both `a` and `b` have produced a value. The
 
 Like combine, but only outputs a new value on a new value to the `b` stream.
 
-![sampledBy](https://raw.github.com/wiki/baconjs/bacon.js/baconjs-sampledby.png)
+![sampledBy](baconjs-sampledby.png)
 
 Ends when `b` ends. If no function is given, just outputs the values of `a`.
 
@@ -28,7 +28,7 @@ Ends when `b` ends. If no function is given, just outputs the values of `a`.
 
 Creates a new stream for each value in the source stream, using the given function `f`. Merges the events from all created streams into the result stream.
 
-![flatMap](https://raw.github.com/wiki/baconjs/bacon.js/baconjs-flatmap.png)
+![flatMap](baconjs-flatmap.png)
 
 Result stream ends when both the source stream and all the so-far created streams have ended.
 
@@ -36,7 +36,7 @@ Result stream ends when both the source stream and all the so-far created stream
 
 Like `flatMap`, flatMapLatest creates new streams for each source event. Instead of merging all created streams, it "switches" (hence the former name "switch") between them so that when a new stream is created, the earlierly created stream is no longer listened to.
 
-![flatMapLatest](https://raw.github.com/wiki/baconjs/bacon.js/baconjs-switch.png)
+![flatMapLatest](baconjs-switch.png)
 
 Result stream ends when source stream has ended and the latest created stream has ended.
 
@@ -44,6 +44,6 @@ Result stream ends when source stream has ended and the latest created stream ha
 
 Scans stream `a` with given seed value. Result Property starts with the seed value and gets a new value for each new value in stream `a`. New values are generated using the given function, which in this case is given in the method accessor form ".concat", that will call the concat method of the strings involved.
 
-![scan](https://raw.github.com/wiki/baconjs/bacon.js/baconjs-scan.png)
+![scan](baconjs-scan.png)
 
 Result Property ends when source stream ends.

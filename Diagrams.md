@@ -4,7 +4,7 @@ I put some diagrams to illustrate how some of the more involved bacon.js methods
 
 Merges events from both streams `a` and `b` into the result stream.
 
-![merge](https://raw.github.com/wiki/baconjs/bacon.js/baconjs-merge.png)
+![merge](baconjs-merge.png)
 
 Result stream ends when both streams have ended.
 

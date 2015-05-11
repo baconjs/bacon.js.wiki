@@ -63,9 +63,7 @@ It's up to you. You may apply FRP to solve some isolated problems in your applic
 
 ### How stable is it? Is it ready for production?
 
-It is in production. There are no known bugs. 182 tests, 1173 assertions for 916 LOC CoffeeScript code. You do the math.
-
-I'm considering the 1.0 label any day now, and no API changes are to be expected. Some were done recently for the 0.1.0 release (see [release notes](https://github.com/raimohanska/bacon.js/blob/master/RELEASE-NOTES.md))
+It's been used in production for year by now. Lots of bugs have been fixed with the help of the open source community on the way.
 
 ### Isn't it slow? How is the performance?
 
@@ -115,3 +113,7 @@ What FRP does to callback hell is the same thing that FP does to for-loops. Some
 Bacon.js used `instanceof` checks and has some internal state that relies on the assumption that there's only one instance of the "Bacon machine".
 
 Use a single instance of Bacon and share it between your frames. Like `window.Bacon = window.parent.Bacon`. See [related issue](https://github.com/baconjs/bacon.js/issues/296)
+
+### Is jQuery requirede?
+
+Nope. Bacon.js adds an `asEventStream` to JQuery objects *if* it finds JQuery. But you can certainly use it without jQuery.

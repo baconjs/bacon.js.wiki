@@ -114,6 +114,6 @@ Bacon.js used `instanceof` checks and has some internal state that relies on the
 
 Use a single instance of Bacon and share it between your frames. Like `window.Bacon = window.parent.Bacon`. See [related issue](https://github.com/baconjs/bacon.js/issues/296)
 
-### Is jQuery requirede?
+### Is jQuery required?
 
 Nope. Bacon.js adds an `asEventStream` to JQuery objects *if* it finds JQuery. But you can certainly use it without jQuery.

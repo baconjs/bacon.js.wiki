@@ -67,9 +67,9 @@ It's been used in production for year by now. Lots of bugs have been fixed with 
 
 ### Isn't it slow? How is the performance?
 
-There are no benchmarks that would compare a large-scale Bacon.js solution to something else as of yet. Neither have I ever heard of anyone experiencing Bacon.js related performance problems. The system is not in fact very complicated, so you shouldn't experience major overhead in comparison with, for instance, just using jQuery events. In my [Worzone](http://juhajasatu.com/worzone/) game I shamelessly throw events around for every little thing that happens in the game (for instance, when a bullet moves a pixel), and according to my profiling in Chrome, the Bacon.js dispatching mechanism doesn't really show in the results. But that's hardly a real performance test. I didn't experience notable performance gain or loss when I converted the game from RxJs either. So, for me, it looks like perf's o.k.
+Depends. In most cases, Bacon.js will not be a deciding factor in the performance of your application. There is, however, some overhead in the Bacon.js event-dispatching system (the system that takes care that your events are delivered correctly when and where they're supposed to be sent). So it'll do just fine when you create Bacon events from mouse events, ajax requests, Socket.IO messages or timers that occur 100 times a second. But it won't be so great for delivering audio samples as events at 44.1 kHz.
 
-There'a a related [Issue](https://github.com/raimohanska/bacon.js/issues/56) related to performance testing.
+Performance benchmarks have shown that Kefir and RxJs have significantly less overhead. The main reason for the higher overhead in Bacon.js is the glitch-free event delivery system.
 
 ### How is the learning curve of Bacon.js?
 
@@ -102,7 +102,7 @@ Bacon.js is a CoffeeScript library that's build into Javascript using [Grunt](ht
 
 Bacon.js is inspired by RxJs and has similar concepts. The main difference in the design is the existence of two flavors of Observables: EventStream and Property, each of which have clearly defined semantics. The RxJs Observable does not tie the semantics as tightly. For instance, in RxJs there are "hot" and "cold" observables that behave differently even though the expose the same Observable interface.
 
-Also, Bacon.js is fully open-source and has (arguably) better documentation.
+Bacon.js also has glitch-free updates and lazy evaluation of event values.
 
 ### Doesn't this turn "callback" hell into "mapfiltercombine" hell? How I will integrate a new developer to my FRP code?
 
@@ -116,4 +116,14 @@ Use a single instance of Bacon and share it between your frames. Like `window.Ba
 
 ### Is jQuery required?
 
-Nope. Bacon.js adds an `asEventStream` to JQuery objects *if* it finds JQuery. But you can certainly use it without jQuery.
+Nope. Bacon.js adds an `asEventStream` to JQuery objects *if* it finds JQuery. But you can certainly use it without jQuery. You can use `Bacon.fromEvent`, `Bacon.from(Node)Callback` and `Bacon.fromBinder` to wrap any event sources in Bacon.
+
+### What does "lazy evaluation" mean in Bacon.js?
+
+There's actually two kinds of "laziness" involved in Bacon.js:
+
+1) When an Observable has zero subscribers, it will not connect to its data source. As a result, nothing will happen unless you add at least one subscriber. Subscribers are added using `onValue`/ `forEach`. The `log` method also adds a subscriber.
+
+2) Some methods, such as `map` and `combine*` also evaluate the event value lazily. This means that the function that you give to `map` as an argument won't be called unless the value is needed. This brings performance benefits in some cases such as when you combine a bunch of values from different sources using `Bacon.combineWith` but you need only some of the values, which you'll extract using `sampledBy`. In this case, the function given to `combineWith` will only be called for the values that are actually extracted using `sampledBy`.
+
+For comparison, the first kind of laziness is implemented in other libraries too (rxjs, kefir at least), while the second kind is (afaik) only implemented in Bacon.js.

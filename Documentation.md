@@ -5,7 +5,10 @@ The [readme](https://github.com/raimohanska/bacon.js/blob/master/README.md) rema
 - [Tutorial part II](http://nullzzz.blogspot.fi/2012/11/baconjs-tutorial-part-ii-get-started.html)
 - [Tutorial part III](http://nullzzz.blogspot.fi/2012/12/baconjs-tutorial-part-iii-ajax-and-stuff.html)
 - [The Chicken-Egg problem](http://baconjs.blogspot.fi/2013/02/chicken-egg-and-baconjs.html) - advanced Bacon
-- [Bacon.js on the server - Abesto's blog](http://abesto.net/bacon-js-on-the-server)
 - Philip Roberts' preso ([video](https://vimeo.com/68987289)) ([slides](http://latentflip.com/bacon-talk-realtimeconfeu/))
-- [Implementing a Functional-Reactive Search UI with Bacon.js](http://joefiorini.com/posts/implementing-a-functional-reactive-search-ui-with-baconjs) by @joefiorini
+- ~~[Bacon.js on the server - Abesto's blog](http://abesto.net/bacon-js-on-the-server)~~
+- ~~[Implementing a Functional-Reactive Search UI with Bacon.js](http://joefiorini.com/posts/implementing-a-functional-reactive-search-ui-with-baconjs) by @joefiorini~~
+
+## Games
+
 - [Implementing Snake in Bacon.js](http://philipnilsson.github.io/badness/) by Philip Nilsson

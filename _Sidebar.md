@@ -5,4 +5,4 @@
 * [Diagrams](https://github.com/raimohanska/bacon.js/wiki/Diagrams)
 * [Related projects](https://github.com/raimohanska/bacon.js/wiki/Related-projects)
 * [Support](https://github.com/raimohanska/bacon.js/wiki/Support)
-* [Migration to 2.0](https://github.com/raimohanska/bacon.js/wiki/Support)
+* [Migration to 2.0](https://github.com/raimohanska/bacon.js/wiki/Migration-from-version-1.0-to-2.0)

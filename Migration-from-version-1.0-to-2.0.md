@@ -2,7 +2,7 @@ There are some breaking changes in the 2.0.0 release. Here's a summary and instr
 
 ### `Event` methods
 
-`Event.value` now contains the event value instead being a function that returns the event value. Similarly `Event.is*` methods have been converted to boolean properties. So, if you use `subscribe`, `withHandler`, `flatMapEvent` or any other method where you have to handle `Event` objects, convert your method calls to property references. For instance: `event.isError()` becomes just `event.isError`.
+`Event.value` now contains the event value instead being a function that returns the event value. Similarly `Event.is*` methods and the `Event.hasValue` method have been converted to boolean properties. So, if you use `subscribe`, `withHandler`, `flatMapEvent` or any other method where you have to handle `Event` objects, convert your method calls to property references. For instance: `event.isError()` becomes just `event.isError`.
 
 ### `EventStreams` are always asynchronous
 

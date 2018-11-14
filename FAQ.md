@@ -1,3 +1,11 @@
+### Why the name?
+
+Well, I stumbled upon [reactive-banana](http://hackage.haskell.org/package/reactive-banana) when researching functional reactive programming. When I started working on my own library in Haskell, I also decided on a food-themed name and Bacon was the first food that I came up with. Hence, [reactive-bacon](http://hackage.haskell.org/package/reactive-bacon).
+
+Then I realized that this could be useful in a Javascript context and some of my actual work and made a Javascript version, called Bacon.js. Using the suffix was fashionable back then I figured.
+
+Later on, someone came up with a more sophisticated story: the library is named after Sir Francis Bacon, the father of the Scientific Method.
+
 ### How do I get the latest value of a Property?
 
 There is no getLatestValue method available and will not be either. You get the value by subscribing to the stream/property (using onValue) and handling the values in your callback. If you need the value of more than one source, use one of the combine methods.

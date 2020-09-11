@@ -55,9 +55,10 @@ Check you [this fiddle](http://jsfiddle.net/563Fm/4/) and [this issue](https://g
 
 ### Does bacon.js support synchronized/atomic updates of Properties?
 
-Yes! Added in v0.4.0. See Issue [#84](https://github.com/raimohanska/bacon.js/issues/85) for more details.
+Yes! Added in v0.4.0. See [Readme](https://github.com/baconjs/bacon.js#atomic-updates) for more details.
 
 Assume you have properties A and B and a property C = A + B. When the value of A changes from `a1` to `a2` and B changes from `b1` to `b2` *simultaneously*, you'd like C to update atomically so that it would go straight from a1+b1 to a2+b2. And it indeed does, starting from 0.4.0.
+
 
 ### How does FRP / Bacon.js work on large scale?
 
@@ -71,7 +72,7 @@ It's up to you. You may apply FRP to solve some isolated problems in your applic
 
 ### How stable is it? Is it ready for production?
 
-It's been used in production for year by now. Lots of bugs have been fixed with the help of the open source community on the way.
+It's been used in production for years. Lots of bugs have been fixed with the help of the open source community on the way.
 
 ### Isn't it slow? How is the performance?
 
@@ -96,9 +97,9 @@ One option is always to create a Bus and just push events into that:
     var bus = new Bacon.Bus()
     bus.push("event")
 
-###  I like coffeescript more than JS, but notice all your examples are in JS. Would I be better off just using JS with Bacon?
+### How about TypeScript?
 
-Bacon.js itself is written in CoffeeScript, which is better-suited for functional programming than Javascript, because of the nicer lambda syntax. Go ahead with CoffeeScript, should work fine. The examples are in JavaScript because that's the lowest common denominator; everyone reads JS.
+Starting from version 3.0 Bacon.js has been written in Typescript. This improves code quality and also guarantees that the typings for Typescript are correct. So, you don't need `@types/baconjs` anymore.
 
 ### How can I integrate bacon to my (coffeescript/haxe/dart/etc) code?
 

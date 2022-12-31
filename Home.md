@@ -5,6 +5,6 @@ Welcome to the bacon.js wiki. There's not much here, be feel free to add stuff. 
 * [Users](https://github.com/raimohanska/bacon.js/wiki/Users) - Who's using Bacon.js
 * [Diagrams](https://github.com/raimohanska/bacon.js/wiki/Diagrams) - For the visual learners
 * [Related projects](https://github.com/raimohanska/bacon.js/wiki/Related-projects)
-
+* [JS courses](https://skillcombo.com/topic/javascript/)
 * Support: [Google Groups](https://groups.google.com/forum/?fromgroups#!forum/baconjs)
 * Support: #baconjs on freenode IRC
